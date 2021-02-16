@@ -1,2 +1,3 @@
 # Project Documentation for the Grocery App
-[Functional Requirements Documents](https://github.com/franaraque/grocery/wiki/Functional-Requirements-Document)
+[Functional Requirements Document](https://github.com/franaraque/grocery/wiki/Functional-Requirements-Document)
+[Non-Functional Requirements Document](https://github.com/franaraque/grocery/wiki/Non-Functional-Requirements-Document)
