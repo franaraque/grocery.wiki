@@ -2,7 +2,7 @@
 
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
-|1| The user should always enter to the home page| High |  |
+|1| The user should always be directed to the home page| High |  |
 |2| The user should have access to a navigation menu at all times| High | |
 |3| The user should be able to shop by searching or by browsing categories | High | |
 |4| The user should be able to specify the quantity of an item and add it to their cart| High | |
