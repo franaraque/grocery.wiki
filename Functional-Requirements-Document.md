@@ -12,4 +12,4 @@
 |8| The user should have the option to login in to claim rewards| Med | |
 |9| The user can use multiple forms of payment | High | |
 |10| The user should be able to return items | High | |
-|11| Users can ask questions about a product | Med | |
+|11| The user can request assistance from a store associate | Med | |
