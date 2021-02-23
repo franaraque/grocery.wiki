@@ -1,0 +1,2 @@
+<br clear="all">
+<img src="https://raw.githubusercontent.com/franaraque/grocery/main/pics/use-case-1.png" width ="25%">
